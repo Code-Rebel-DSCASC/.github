@@ -1,6 +1,6 @@
 <p align="center">
-  <img src="1.png" alt="Code Rebel Logo" width="120" height="120"/>
-  <img src="College-logo.png" alt="College Logo" width="250"/>
+  <img src="./1.png" alt="Code Rebel Logo" width="120" height="120"/>
+  <img src="./College-logo.png" alt="College Logo" width="250"/>
 </p>
 
 <h1 align="center">🚀 Code Rebel – Official Coding Club 🚀</h1>
